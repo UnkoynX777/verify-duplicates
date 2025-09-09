@@ -1,0 +1,41 @@
+{
+  "name": "-duplicates",
+  "version": "1.0.0",
+  "description": "Uma ferramenta eficiente para identificar e separar linhas duplicadas de arquivos de texto. Processa arquivos grandes rapidamente e gera relatórios detalhados com estatísticas.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "duplicate",
+    "duplicates",
+    "text-processing",
+    "file-processing",
+    "line-processing",
+    "data-cleaning",
+    "text-analysis",
+    "file-utilities",
+    "nodejs",
+    "javascript",
+    "cli-tool",
+    "text-manipulation",
+    "duplicate-removal",
+    "file-analyzer",
+    "data-processing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/UnkoynX777/verify-duplicates.git"
+  },
+  "bugs": {
+    "url": "https://github.com/UnkoynX777/verify-duplicates/issues"
+  },
+  "homepage": "https://github.com/UnkoynX777/verify-duplicates#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
